@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome to Hades tech: cumpleaños de Ximena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--arch:#2b2b2b;--gold:#f2c500;--gold2:#a98a0a;--ivory:#ece6d3;--panel:#141414;--line:#4a3f0f;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a}}
+:root[data-theme="dark"]{--bg:#0a0a0a}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ivory);font-family:"Inter",Arial,sans-serif;font-size:18px;line-height:1.55}
+.wrap{position:relative;max-width:480px;margin:0 auto;overflow:hidden;padding:44px 24px 40px}
+.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.in{position:relative}
+.gold{background:linear-gradient(180deg,#ffe45c 0%,var(--gold) 45%,var(--gold2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bl{font-family:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;font-weight:400;margin:0;line-height:.95}
+h1.bl{font-size:clamp(50px,15.5vw,76px);text-align:left}
+h1 small{display:block;font-size:.62em;margin-bottom:4px}
+.arch{width:200px;height:250px;margin:30px auto 0;border-radius:100px 100px 14px 14px;padding:5px;background:linear-gradient(180deg,#ffe45c,var(--gold2));box-shadow:0 0 40px rgba(242,197,0,.24);animation:float 5s ease-in-out 1s infinite}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:96px 96px 3px 3px;display:block;border:3px solid var(--bg)}
+.inv{margin:30px 0 0;font-size:25px;font-weight:700;color:var(--gold)}
+.facts{margin:16px 0 0;font-size:20px;font-weight:600;color:var(--gold);line-height:1.5}
+.facts span{display:block}
+.fun{margin:18px 0 0;font-size:18px;font-weight:600;color:#e0b43c}
+.name{margin:22px 0 0;font-size:clamp(84px,27vw,124px)}
+.panel{position:relative;margin-top:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#19170f,var(--panel) 55%);border-radius:14px;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .25s ease,border-color .25s ease}
+.panel:hover{transform:translateY(-3px);border-color:rgba(242,197,0,.55)}
+.panel h2{margin:0 0 14px;font-weight:700;font-size:21px;color:var(--gold)}
+.panel p{margin:0}
+.ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ul li{display:flex;gap:14px;align-items:flex-start}
+.activity-icon{flex:none;width:48px;height:48px;padding:10px;border:1px solid rgba(242,197,0,.3);border-radius:14px;background:rgba(242,197,0,.08);color:var(--gold)}
+.activity-icon svg{display:block;width:100%;height:100%}
+.ul strong,.ul small{display:block}
+.ul strong{font-size:17px}
+.ul small{margin-top:2px;color:#cfc8b2;font-size:15px;line-height:1.45}
+.stop{padding:14px 0}
+.stop+.stop{border-top:1px solid rgba(242,197,0,.18)}
+.stop-heading{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.stop-number{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#0a0a0a;font-weight:800}
+.stop h3{margin:0;font-size:17px;line-height:1.3}
+.stop p{margin:3px 0 0;color:#cfc8b2;font-size:14px}
+.map-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.map-link{display:flex;min-height:44px;gap:7px;align-items:center;justify-content:center;padding:9px 7px;border:1px solid rgba(242,197,0,.55);border-radius:10px;color:var(--gold);font-size:14px;font-weight:700;text-decoration:none;transition:background .2s ease,color .2s ease,transform .2s ease}
+.map-link:hover,.map-link:focus-visible{background:var(--gold);color:#0a0a0a;transform:translateY(-2px)}
+.map-link svg{width:19px;height:19px;flex:none}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.2,1)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+h1.bl{animation:arrive .7s ease-out both}
+.btn{display:flex;gap:14px;align-items:center;text-decoration:none;border-radius:6px;padding:13px 14px;margin-top:12px;font-weight:700;line-height:1.25;font-size:19px}
+.btn svg{flex:none;width:26px;height:26px}
+.btn small{display:block;font-weight:500;font-size:16px;opacity:.9}
+.btn.solid{background:var(--gold);color:#0a0a0a}
+.btn.line{border:1.5px solid var(--gold);color:var(--gold)}
+.btn:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}
+.sub{margin:0 0 4px;color:#cfc8b2;font-size:17px}
+.end{margin:30px 0 0;text-align:center;font-size:30px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<svg class="bg" viewBox="0 0 480 1500" preserveAspectRatio="xMidYMin slice" fill="none" stroke="#2b2b2b" stroke-width="5" aria-hidden="true">
+<path d="M120 1500V420Q120 230 240 160Q360 230 360 420V1500"/>
+<path d="M120 1500V420Q120 230 240 160Q360 230 360 420V1500" transform="translate(0 40)" opacity=".5"/>
+<path d="M-30 1500V560Q-30 400 50 360Q110 400 110 560V1500"/>
+<path d="M370 1500V560Q370 400 430 360Q510 400 510 560V1500"/>
+<circle cx="240" cy="270" r="46"/><circle cx="240" cy="270" r="26"/>
+<path d="M240 560v620M170 700h140" stroke="#f2c500" stroke-width="22" opacity=".16"/>
+</svg>
+<div class="in">
+<h1 class="bl gold"><small>Welcome to</small>Hades tech</h1>
+<div class="arch"><img src="assets/xime-emblem.png" alt="Emblema negro sobre fondo rosa"></div>
+<p class="inv">Te invito a festejar mi cumple</p>
+<p class="facts"><span>Sábado 5 de diciembre</span><span>A la 1:00 p. m.</span></p>
+<p class="fun">Albercada, lleva lo necesario y conoce gente nueva!</p>
+<p class="bl gold name">Ximena</p>
+
+<div class="panel">
+<h2>Qué habrá</h2>
+<ul class="ul">
+<li><span class="activity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-1.6 8H5.6z"/><path d="M3 10c0-1.2 1-2 2-2s2 .8 2 2c0-1.2 1-2 2-2s2 .8 2 2c0-1.2 1-2 2-2s2 .8 2 2c0-1.2 1-2 2-2s2 .8 2 2"/><path d="M8 13h.01M12 15h.01M16 13h.01"/></svg></span><span><strong>Ramen para todos</strong><small>Una pausa deliciosa para recargar energía.</small></span></li>
+<li><span class="activity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M6.5 11a5.5 5.5 0 0 0 11 0M12 16.5v4M9 20.5h6"/></svg></span><span><strong>Karaoke</strong><small>Prepara tu canción favorita.</small></span></li>
+<li><span class="activity-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7c2.3 0 2.3 2 4.7 2s2.3-2 4.6-2S14.7 9 17 9s2.4-2 4.7-2"/><path d="M3 13c2.3 0 2.3 2 4.7 2s2.3-2 4.6-2 2.4 2 4.7 2 2.4-2 4.7-2"/><path d="M3 19c2.3 0 2.3 2 4.7 2s2.3-2 4.6-2 2.4 2 4.7 2 2.4-2 4.7-2"/></svg></span><span><strong>Alberca</strong><small>Lleva ropa de baño sin algodón y tu toalla.</small></span></li>
+</ul>
+</div>
+
+<div class="panel">
+<h2>Cómo llegar</h2>
+<p class="sub">Abre las ubicaciones en este orden:</p>
+<div class="stop">
+<div class="stop-heading"><span class="stop-number">1</span><div><h3>Aurrerá Misiones de San Francisco</h3><p>Primero llega a este punto</p></div></div>
+<div class="map-options" aria-label="Elige la aplicación para la primera ubicación">
+<a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aurrera+Misiones+de+San+Francisco+Ocotlan" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Google Maps</a>
+<a class="map-link" href="https://waze.com/ul?q=Aurrera%20Misiones%20de%20San%20Francisco%20Ocotlan&amp;navigate=yes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11z"/><path d="m10 7 5 3-5 3z"/></svg>Waze</a>
+</div>
+</div>
+<div class="stop">
+<div class="stop-heading"><span class="stop-number">2</span><div><h3>Residencial Clemente Uno</h3><p>Calle La Cordillera 164, Int. 9</p></div></div>
+<div class="map-options" aria-label="Elige la aplicación para la segunda ubicación">
+<a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+La+Cordillera+164+Residencial+Clemente+Uno+San+Francisco+Ocotlan+72680" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Google Maps</a>
+<a class="map-link" href="https://waze.com/ul?q=Calle%20La%20Cordillera%20164%20Residencial%20Clemente%20Uno%20San%20Francisco%20Ocotlan%2072680&amp;navigate=yes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11z"/><path d="m10 7 5 3-5 3z"/></svg>Waze</a>
+</div>
+</div>
+</div>
+
+<div class="panel">
+<h2>¿Tienes dudas?</h2>
+<p class="sub">Escríbele o llámale a Diana Ibeth, mamá de Ximena.</p>
+<a class="btn solid" href="tel:+522227538422"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Llamar por teléfono<small>222 753 8422</small></span></a>
+<a class="btn line" href="https://wa.me/522227538422" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8z"/><path d="M9.5 8.5c0 3 2 5 5 5l1-1.5-2-1-.8.8c-.8-.4-1.5-1.1-1.9-1.9l.8-.8-1-2z"/></svg><span>Enviar WhatsApp<small>222 753 8422</small></span></a>
+</div>
+<p class="bl gold end">¡Te esperamos!</p>
+</div>
+</div>
+<script>
+if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll(".panel").forEach(panel => {
+    panel.classList.add("reveal");
+    revealObserver.observe(panel);
+  });
+}
+</script>
+</body>
+</html>
