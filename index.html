@@ -7,33 +7,34 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0a;--arch:#2b2b2b;--gold:#f2c500;--gold2:#a98a0a;--ivory:#ece6d3;--panel:#141414;--line:#4a3f0f;color-scheme:dark;
+:root{--bg:#08080d;--arch:#2b2b2b;--gold:#f2c500;--gold2:#a98a0a;--ivory:#ece6d3;--panel:#141018;--line:#542543;color-scheme:dark;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a}}
 :root[data-theme="dark"]{--bg:#0a0a0a}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ivory);font-family:"Inter",Arial,sans-serif;font-size:18px;line-height:1.55}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 5%,rgba(255,37,106,.18),transparent 38%),radial-gradient(ellipse at 7% 42%,rgba(139,42,255,.13),transparent 30%),radial-gradient(ellipse at 94% 76%,rgba(28,186,218,.1),transparent 28%);color:var(--ivory);font-family:"Inter",Arial,sans-serif;font-size:18px;line-height:1.55;text-align:center}
 .wrap{position:relative;max-width:480px;margin:0 auto;overflow:hidden;padding:44px 24px 40px}
-.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.in{position:relative}
+.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.88}
+.bg .pulse{animation:neon-pulse 4.5s ease-in-out infinite alternate}
+.in{position:relative;text-align:center}
 .gold{background:linear-gradient(180deg,#ffe45c 0%,var(--gold) 45%,var(--gold2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .bl{font-family:"UnifrakturMaguntia","Old English Text MT",Georgia,serif;font-weight:400;margin:0;line-height:.95}
-h1.bl{font-size:clamp(50px,15.5vw,76px);text-align:left}
+h1.bl{font-size:clamp(50px,15.5vw,76px);text-align:center}
 h1 small{display:block;font-size:.62em;margin-bottom:4px}
-.arch{width:200px;height:250px;margin:30px auto 0;border-radius:100px 100px 14px 14px;padding:5px;background:linear-gradient(180deg,#ffe45c,var(--gold2));box-shadow:0 0 40px rgba(242,197,0,.24);animation:float 5s ease-in-out 1s infinite}
+.arch{width:200px;height:250px;margin:30px auto 0;border-radius:100px 100px 14px 14px;padding:5px;background:linear-gradient(180deg,#ff4b88,#a64dff 58%,var(--gold2));box-shadow:0 0 40px rgba(255,47,119,.3);animation:float 5s ease-in-out 1s infinite}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:96px 96px 3px 3px;display:block;border:3px solid var(--bg)}
 .inv{margin:30px 0 0;font-size:25px;font-weight:700;color:var(--gold)}
 .facts{margin:16px 0 0;font-size:20px;font-weight:600;color:var(--gold);line-height:1.5}
 .facts span{display:block}
 .fun{margin:18px 0 0;font-size:18px;font-weight:600;color:#e0b43c}
 .name{margin:22px 0 0;font-size:clamp(84px,27vw,124px)}
-.panel{position:relative;margin-top:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#19170f,var(--panel) 55%);border-radius:14px;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .25s ease,border-color .25s ease}
+.panel{position:relative;margin-top:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,rgba(35,12,28,.96),rgba(12,12,20,.96) 55%);border-radius:14px;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .25s ease,border-color .25s ease}
 .panel:hover{transform:translateY(-3px);border-color:rgba(242,197,0,.55)}
 .panel h2{margin:0 0 14px;font-weight:700;font-size:21px;color:var(--gold)}
 .panel p{margin:0}
 .ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.ul li{display:flex;gap:14px;align-items:flex-start}
+.ul li{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
 .activity-icon{flex:none;width:48px;height:48px;padding:10px;border:1px solid rgba(242,197,0,.3);border-radius:14px;background:rgba(242,197,0,.08);color:var(--gold)}
 .activity-icon svg{display:block;width:100%;height:100%}
 .ul strong,.ul small{display:block}
@@ -41,7 +42,7 @@ h1 small{display:block;font-size:.62em;margin-bottom:4px}
 .ul small{margin-top:2px;color:#cfc8b2;font-size:15px;line-height:1.45}
 .stop{padding:14px 0}
 .stop+.stop{border-top:1px solid rgba(242,197,0,.18)}
-.stop-heading{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.stop-heading{display:flex;flex-direction:column;gap:8px;align-items:center;margin-bottom:12px;text-align:center}
 .stop-number{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#0a0a0a;font-weight:800}
 .stop h3{margin:0;font-size:17px;line-height:1.3}
 .stop p{margin:3px 0 0;color:#cfc8b2;font-size:14px}
@@ -56,8 +57,10 @@ h1 small{display:block;font-size:.62em;margin-bottom:4px}
 .reveal.is-visible{opacity:1;transform:translateY(0)}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @keyframes arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes neon-pulse{from{opacity:.12}to{opacity:.42}}
 h1.bl{animation:arrive .7s ease-out both}
-.btn{display:flex;gap:14px;align-items:center;text-decoration:none;border-radius:6px;padding:13px 14px;margin-top:12px;font-weight:700;line-height:1.25;font-size:19px}
+.btn{display:flex;gap:14px;align-items:center;justify-content:center;text-decoration:none;border-radius:6px;padding:13px 14px;margin-top:12px;font-weight:700;line-height:1.25;font-size:19px}
+.btn span{text-align:center}
 .btn svg{flex:none;width:26px;height:26px}
 .btn small{display:block;font-weight:500;font-size:16px;opacity:.9}
 .btn.solid{background:var(--gold);color:#0a0a0a}
@@ -70,13 +73,23 @@ h1.bl{animation:arrive .7s ease-out both}
 </head>
 <body>
 <div class="wrap">
-<svg class="bg" viewBox="0 0 480 1500" preserveAspectRatio="xMidYMin slice" fill="none" stroke="#2b2b2b" stroke-width="5" aria-hidden="true">
-<path d="M120 1500V420Q120 230 240 160Q360 230 360 420V1500"/>
-<path d="M120 1500V420Q120 230 240 160Q360 230 360 420V1500" transform="translate(0 40)" opacity=".5"/>
-<path d="M-30 1500V560Q-30 400 50 360Q110 400 110 560V1500"/>
-<path d="M370 1500V560Q370 400 430 360Q510 400 510 560V1500"/>
-<circle cx="240" cy="270" r="46"/><circle cx="240" cy="270" r="26"/>
-<path d="M240 560v620M170 700h140" stroke="#f2c500" stroke-width="22" opacity=".16"/>
+<svg class="bg" viewBox="0 0 480 1800" preserveAspectRatio="xMidYMin slice" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<defs>
+<radialGradient id="inferno-glow"><stop stop-color="#ff286f" stop-opacity=".34"/><stop offset="1" stop-color="#ff286f" stop-opacity="0"/></radialGradient>
+<linearGradient id="neon-line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff286f"/><stop offset=".52" stop-color="#b64dff"/><stop offset="1" stop-color="#43dfff"/></linearGradient>
+</defs>
+<ellipse class="pulse" cx="240" cy="330" rx="230" ry="250" fill="url(#inferno-glow)"/>
+<path d="M78 1800V540Q78 275 240 178Q402 275 402 540V1800" stroke="url(#neon-line)" stroke-width="3" opacity=".25"/>
+<path d="M126 1800V560Q126 370 240 300Q354 370 354 560V1800" stroke="#ad45ff" stroke-width="2" opacity=".2"/>
+<path d="M0 150h54v62h34v84h52M0 490h38v58h48v94h60M0 1030h58v72h38v88h50M0 1510h46v-64h48v-92h50" stroke="url(#neon-line)" stroke-width="2" opacity=".33"/>
+<path d="M480 250h-56v74h-34v84h-52M480 650h-40v58h-48v94h-38M480 1210h-60v74h-38v88h-50M480 1660h-48v-64h-48v-92h-42" stroke="url(#neon-line)" stroke-width="2" opacity=".3"/>
+<path d="M202 320l-34 34 32 32M278 320l34 34-32 32M192 410l48 48 48-48M180 550h-32v64h32M300 550h32v64h-32" stroke="#ff4c89" stroke-width="2" opacity=".25"/>
+<circle cx="240" cy="350" r="82" stroke="#ff3d82" stroke-width="2" opacity=".28"/>
+<circle cx="240" cy="350" r="58" stroke="#a64dff" stroke-width="2" opacity=".24"/>
+<circle cx="88" cy="296" r="5" fill="#ff4c89"/><circle cx="156" cy="394" r="4" fill="#43dfff"/>
+<circle cx="392" cy="408" r="5" fill="#b64dff"/><circle cx="324" cy="518" r="4" fill="#ff4c89"/>
+<circle cx="92" cy="642" r="4" fill="#43dfff"/><circle cx="386" cy="802" r="5" fill="#ff4c89"/>
+<circle cx="90" cy="1190" r="5" fill="#b64dff"/><circle cx="384" cy="1400" r="4" fill="#43dfff"/>
 </svg>
 <div class="in">
 <h1 class="bl gold"><small>Welcome to</small>Hades tech</h1>
